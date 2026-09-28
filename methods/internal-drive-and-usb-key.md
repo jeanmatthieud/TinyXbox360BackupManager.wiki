@@ -30,8 +30,7 @@ directement sur le **disque dur interne** de la console via le réseau (FTP).
 6. Ajoutez vos jeux : voir la section « [[Home#installation-des-jeux|Installation des jeux]] »
    de la page d'accueil. Chaque jeu est converti sur votre ordinateur puis envoyé à la console
    par FTP — c'est l'étape la plus longue, soyez patient.
-7. Pensez à faire les réglages Aurora décrits dans « [[Home#configuration-daurora|Configuration
-   d'Aurora]] », notamment **Content → Manage Paths** pour que vos jeux apparaissent.
+7. Pensez à faire les réglages Aurora décrits dans « [[Home#configuration-daurora|Configuration d'Aurora]] », notamment **Content → Manage Paths** pour que vos jeux apparaissent.
 
 > 📸 **Capture à prendre** : l'écran réseau d'Aurora avec l'IP visible, puis la fenêtre de
 > connexion FTP dans l'app remplie, puis un transfert de jeu en cours.

@@ -46,9 +46,9 @@ Il y a trois choix qui s'offrent à vous, en fonction de votre Xbox 360 et du ma
 
 | Méthode | Niveau | Mod / Jeux | Avantages | Inconvénients |
 |---|---|---|---|---|
-| [[methods/external-usb-drive\|1. Disque USB externe]] | Débutant | Les deux sur un disque dur externe, branché en permanence sur la console | Jeux copiés rapidement ; rien à démonter | Disque externe branché en permanence ; compatibilité Xbox OG limitée sans le [[og-xbox-compatibility\|Toolbox de compatibilité]] |
-| [[methods/internal-drive-and-usb-key\|2. Disque interne, mod par clé USB]] | Intermédiaire | Mod sur une clé USB ; jeux sur le disque interne (copiés en FTP) | Une clé USB suffit, très discret | Copie des jeux lente (FTP) ; console et ordinateur doivent être sur le même réseau local |
-| [[methods/fully-internal\|3. Tout en interne]] | Expert | Les deux sur le disque dur de la console | Rien de branché au quotidien ; transferts très rapides | Adaptateur SATA/eSATA/USB nécessaire ; disque à ressortir pour ajouter des jeux (ou FTP, lent) ; incompatible Bad Storage (stockage > 500 Go) |
+| [1. Disque USB externe](methods/external-usb-drive) | Débutant | Les deux sur un disque dur externe, branché en permanence sur la console | Jeux copiés rapidement ; rien à démonter | Disque externe branché en permanence ; compatibilité Xbox OG limitée sans le [Toolbox de compatibilité](og-xbox-compatibility) |
+| [2. Disque interne, mod par clé USB](methods/internal-drive-and-usb-key) | Intermédiaire | Mod sur une clé USB ; jeux sur le disque interne (copiés en FTP) | Une clé USB suffit, très discret | Copie des jeux lente (FTP) ; console et ordinateur doivent être sur le même réseau local |
+| [3. Tout en interne](methods/fully-internal) | Expert | Les deux sur le disque dur de la console | Rien de branché au quotidien ; transferts très rapides | Adaptateur SATA/eSATA/USB nécessaire ; disque à ressortir pour ajouter des jeux (ou FTP, lent) ; incompatible Bad Storage (stockage > 500 Go) |
 
 Quelle que soit la méthode choisie, il reste toujours possible par la suite d'envoyer des jeux
 par FTP (voir la [[methods/internal-drive-and-usb-key|méthode 2]]), tant qu'Aurora tourne sur la
@@ -88,4 +88,4 @@ pour ouvrir **Settings**) :
 > d'Aurora.
 
 ## Pour aller plus loin
-- [[og-xbox-compatibility]] — augmenter la compatibilité des jeux Xbox (originale) sur votre 360.
+- [[og-xbox-compatibility|Augmenter la compatibilité des jeux Xbox (originale) sur votre 360]]
