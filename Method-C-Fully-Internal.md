@@ -1,12 +1,12 @@
-# Méthode 3 — Jeux et mod sur disque interne (expert)
+# Method C : Jeux et mod sur disque interne (expert)
 
 Le mod est installé **directement sur le disque dur de la console** : plus besoin de clé USB
 au démarrage. Les jeux sont copiés en branchant ce même disque sur votre ordinateur.
 
 > [!WARNING]
 > **Expérimental, réservé aux utilisateurs à l'aise avec un adaptateur de disque et l'idée de
-> faire une sauvegarde avant.** Préférez la [[methods/external-usb-drive|méthode 1]] ou
-> [[methods/internal-drive-and-usb-key|2]] en cas de doute.
+> faire une sauvegarde avant.** Préférez la [Method A](Method-A-External-USB-Drive) ou la
+> [Method B](Method-B-Internal-Drive-and-USB-Key) en cas de doute.
 
 ## Prérequis
 
@@ -41,7 +41,7 @@ au démarrage. Les jeux sont copiés en branchant ce même disque sur votre ordi
    disque.
 5. Cliquez sur l'icône **Select a target** → **Xbox 360 Internal Hard Drive (FATX)** →
    sélectionnez le disque dans la liste.
-6. Ajoutez vos jeux : voir la section « [[Home#installation-des-jeux|Installation des jeux]] »
+6. Ajoutez vos jeux : voir la section « [Installation des jeux](Home#installation-des-jeux) »
    de la page d'accueil — la copie est locale, donc rapide.
 7. Une fois terminé, débranchez le disque et remontez-le dans la console.
 8. Rallumez la console **sans aucune clé USB branchée** : le mod se lance de lui-même.
@@ -56,7 +56,7 @@ au démarrage. Les jeux sont copiés en branchant ce même disque sur votre ordi
 - **Mon disque fait plus de 500 Go et le mod refuse de s'installer** : il s'agit probablement
   d'un disque **Bad Storage**, non supporté pour installer BadAvatar. Il reste toutefois
   possible d'y installer vos jeux directement (étape 5 et suivantes) — il vous faudra alors
-  passer par la [[methods/internal-drive-and-usb-key|méthode 2]] pour lancer le mod via une clé USB.
+  passer par la [Method B](Method-B-Internal-Drive-and-USB-Key) pour lancer le mod via une clé USB.
 - Pour retirer le mod du disque, connectez-vous au disque (« Xbox 360 Internal Hard Drive
   (FATX) »), puis sur la page **Device status**, carte **BadAvatar on the hard drive**, cliquez
   sur **Remove BadAvatar from this hard drive**.

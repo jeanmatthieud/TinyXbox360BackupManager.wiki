@@ -13,7 +13,7 @@ Ce guide ne vous indiquera pas où trouver vos jeux.
 - **Toute console Xbox 360** (Fat, Slim, E) est compatible, à condition d'avoir la **dernière
   version du dashboard, la 2.0.17559.0** (vérifiable dans **Settings › System › Console Info**).
   Si ce n'est pas le cas, pas de panique : la mise à jour peut être installée **en même temps
-  que le mod**, voir [[create-a-badavatar-usb-key]].
+  que le mod**, voir [Créer une clé USB BadAvatar](Create-a-BadAvatar-USB-Key).
 - **Déconnectez la console d'Internet** avant de lancer l'exploit (câble Ethernet débranché,
   réseau Wi-Fi oublié) — sans quoi vous risquez un bannissement Xbox Live.
 - **Désactivez la connexion automatique de profil** : bouton Guide Xbox → onglet **Settings** →
@@ -35,8 +35,8 @@ choisie :
    dashboard Microsoft habituel. C'est depuis Aurora que vous retrouverez et lancerez vos jeux.
 
 Cette opération s'exécute automatiquement à chaque démarrage, en quelques secondes seulement,
-tant que la clé USB ou le disque dur qui la contient reste branché sur la console (méthodes 1 et
-2 ci-dessous). Avec la méthode 3, ce n'est pas différent : le mod doit être exécuté à chaque
+tant que la clé USB ou le disque dur qui la contient reste branché sur la console (méthodes A et
+B ci-dessous). Avec la méthode C, ce n'est pas différent : le mod doit être exécuté à chaque
 démarrage également, sauf qu'il est installé sur le disque dur de la console elle-même, donc
 aucun élément supplémentaire à brancher.
 
@@ -46,12 +46,12 @@ Il y a trois choix qui s'offrent à vous, en fonction de votre Xbox 360 et du ma
 
 | Méthode | Niveau | Mod / Jeux | Avantages | Inconvénients |
 |---|---|---|---|---|
-| [1. Disque USB externe](methods/external-usb-drive) | Débutant | Les deux sur un disque dur externe, branché en permanence sur la console | Jeux copiés rapidement ; rien à démonter | Disque externe branché en permanence ; compatibilité Xbox OG limitée sans le [Toolbox de compatibilité](og-xbox-compatibility) |
-| [2. Disque interne, mod par clé USB](methods/internal-drive-and-usb-key) | Intermédiaire | Mod sur une clé USB ; jeux sur le disque interne (copiés en FTP) | Une clé USB suffit, très discret | Copie des jeux lente (FTP) ; console et ordinateur doivent être sur le même réseau local |
-| [3. Tout en interne](methods/fully-internal) | Expert | Les deux sur le disque dur de la console | Rien de branché au quotidien ; transferts très rapides | Adaptateur SATA/eSATA/USB nécessaire ; disque à ressortir pour ajouter des jeux (ou FTP, lent) ; incompatible Bad Storage (stockage > 500 Go) |
+| [A. Disque USB externe](Method-A-External-USB-Drive) | Débutant | Les deux sur un disque dur externe, branché en permanence sur la console | Jeux copiés rapidement ; rien à démonter | Disque externe branché en permanence ; compatibilité Xbox OG limitée sans le [Toolbox de compatibilité](OG-Xbox-Compatibility) |
+| [B. Disque interne, mod par clé USB](Method-B-Internal-Drive-and-USB-Key) | Intermédiaire | Mod sur une clé USB ; jeux sur le disque interne (copiés en FTP) | Une clé USB suffit, très discret | Copie des jeux lente (FTP) ; console et ordinateur doivent être sur le même réseau local |
+| [C. Tout en interne](Method-C-Fully-Internal) | Expert | Les deux sur le disque dur de la console | Rien de branché au quotidien ; transferts très rapides | Adaptateur SATA/eSATA/USB nécessaire ; disque à ressortir pour ajouter des jeux (ou FTP, lent) ; incompatible Bad Storage (stockage > 500 Go) |
 
 Quelle que soit la méthode choisie, il reste toujours possible par la suite d'envoyer des jeux
-par FTP (voir la [[methods/internal-drive-and-usb-key|méthode 2]]), tant qu'Aurora tourne sur la
+par FTP (voir la [Method B](Method-B-Internal-Drive-and-USB-Key)), tant qu'Aurora tourne sur la
 console.
 
 ## Installation des jeux
@@ -88,4 +88,4 @@ pour ouvrir **Settings**) :
 > d'Aurora.
 
 ## Pour aller plus loin
-- [[og-xbox-compatibility|Augmenter la compatibilité des jeux Xbox (originale) sur votre 360]]
+- [Augmenter la compatibilité des jeux Xbox (originale) sur votre 360](OG-Xbox-Compatibility)

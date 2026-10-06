@@ -1,4 +1,4 @@
-# Méthode 2 — Jeux sur disque interne, mod via clé USB (intermédiaire)
+# Method B : Jeux sur disque interne, mod via clé USB (intermédiaire)
 
 Une petite clé USB sert uniquement à lancer le mod à chaque démarrage ; les jeux sont copiés
 directement sur le **disque dur interne** de la console via le réseau (FTP).
@@ -14,12 +14,12 @@ directement sur le **disque dur interne** de la console via le réseau (FTP).
 
 ## Étapes
 
-1. Suivez [[create-a-badavatar-usb-key]] pour préparer votre clé USB.
+1. Suivez [Créer une clé USB BadAvatar](Create-a-BadAvatar-USB-Key) pour préparer votre clé USB.
 2. Branchez la console en Ethernet à votre réseau local (box/routeur), **sans accès à
    Internet/Xbox Live** — par exemple en la reliant directement à votre ordinateur, ou sur un
    réseau/box dont l'accès internet est coupé.
 3. Démarrez la console avec la clé branchée (voir « Démarrer la console avec la clé » dans
-   [[create-a-badavatar-usb-key]]).
+   [Créer une clé USB BadAvatar](Create-a-BadAvatar-USB-Key)).
 4. Dans TinyXbox360BackupManager, cliquez sur l'icône **Select a target** (bas à gauche) →
    **Remote Xbox 360 over Network (WiFi / Ethernet)**. L'app recherche automatiquement votre
    Xbox 360 sur le réseau et affiche son IP si elle la trouve.
@@ -27,10 +27,10 @@ directement sur le **disque dur interne** de la console via le réseau (FTP).
    identifiants FTP (`xboxftp` / `xboxftp` par défaut) — sur la console, dans Aurora, appuyez
    sur **Select** pour afficher son IP, puis **Start → Modules → FTP Server** pour les
    identifiants. Cliquez sur **Connect**.
-6. Ajoutez vos jeux : voir la section « [[Home#installation-des-jeux|Installation des jeux]] »
+6. Ajoutez vos jeux : voir la section « [Installation des jeux](Home#installation-des-jeux) »
    de la page d'accueil. Chaque jeu est converti sur votre ordinateur puis envoyé à la console
    par FTP — c'est l'étape la plus longue, soyez patient.
-7. Pensez à faire les réglages Aurora décrits dans « [[Home#configuration-daurora|Configuration d'Aurora]] », notamment **Content → Manage Paths** pour que vos jeux apparaissent.
+7. Pensez à faire les réglages Aurora décrits dans « [Configuration d'Aurora](Home#configuration-daurora) », notamment **Content → Manage Paths** pour que vos jeux apparaissent.
 
 > 📸 **Capture à prendre** : l'écran réseau d'Aurora avec l'IP visible, puis la fenêtre de
 > connexion FTP dans l'app remplie, puis un transfert de jeu en cours.

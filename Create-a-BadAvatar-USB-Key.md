@@ -1,12 +1,12 @@
 # Créer une clé USB BadAvatar
 
-Cette page est commune aux méthodes [[methods/external-usb-drive|1]] et
-[[methods/internal-drive-and-usb-key|2]] : elle explique comment préparer le support qui
+Cette page est commune aux méthodes [A](Method-A-External-USB-Drive) et
+[B](Method-B-Internal-Drive-and-USB-Key) : elle explique comment préparer le support qui
 lance le mod (dashboard **Aurora**) au démarrage de la console, sans rien souder ni ouvrir.
 
 ## Prérequis
 
-- Une clé USB (ou un disque dur externe pour la [[methods/external-usb-drive|méthode 1]]),
+- Une clé USB (ou un disque dur externe pour la [Method A](Method-A-External-USB-Drive)),
   fraîchement formatée en FAT32 (donc vide).
 
 ## Étapes
@@ -50,4 +50,4 @@ lance le mod (dashboard **Aurora**) au démarrage de la console, sans rien soude
 - **Ça ne se lance pas sur la console** : vérifiez que le disque est bien branché avant
   l'allumage.
 - **Non persistant** : cette méthode doit être refaite à chaque démarrage/redémarrage de la
-  console. Pour ne plus avoir de clé à brancher, voir [[methods/fully-internal]].
+  console. Pour ne plus avoir de clé à brancher, voir [Method C](Method-C-Fully-Internal).
