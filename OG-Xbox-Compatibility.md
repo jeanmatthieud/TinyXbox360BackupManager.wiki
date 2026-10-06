@@ -1,75 +1,76 @@
-# Augmenter la compatibilité des jeux Xbox (originale)
+# Improve original Xbox game compatibility
 
-La Xbox 360 joue aux jeux Xbox (originale) via un émulateur de Microsoft. Il ne vit pas avec
-vos jeux : il occupe une partition à part du disque dur, appelée **`HddX`**. Cette partition
-n'existe que sur les disques formatés en usine par Microsoft — un disque tiers, reformaté, ou
-qui a perdu cette partition **ne peut tout simplement pas lancer de jeu Xbox (originale)**,
-quoi qu'affiche le dashboard.
+The Xbox 360 plays original Xbox games through a Microsoft emulator. It doesn't live alongside
+your games: it sits on a separate partition of the hard drive, called **`HddX`**. This partition
+only exists on drives factory-formatted by Microsoft — a third-party drive, a reformatted one,
+or one that has lost this partition **simply cannot run original Xbox games**, whatever the
+dashboard shows.
 
-Le tableau **Toolbox** de TinyXbox360BackupManager permet de recréer/mettre à jour cette
-partition.
+The **Toolbox** in TinyXbox360BackupManager lets you recreate/update this partition.
 
 > [!WARNING]
-> **Expérimental.** Cette opération remplace la partition, en effaçant d'abord ce qui s'y
-> trouve. **Cochez « Backup the current compatibility files first (zip file) »** au premier
-> essai — vous choisissez où l'archive est enregistrée.
+> **Experimental.** This operation replaces the partition, wiping its current contents first.
+> **Tick "Backup the current compatibility files first (zip file)"** on your first
+> try — you choose where the archive is saved.
 
-## Prérequis
+## Requirements
 
-- Aucune cible connectée dans l'app (déconnectez-vous d'abord, comme pour l'outil BadAvatar) —
-  c'est cet outil qui vous fera choisir la console, à l'étape 6 : par le réseau (console
-  allumée, Aurora lancé) ou par le disque dur branché à l'ordinateur.
-- Si la partition `HddX` n'existe pas du tout sur votre disque, cet outil ne peut pas la créer
-  — il vous l'indiquera. Il faut d'abord la recréer avec l'homebrew *HDD Compatibility
-  Partition Fixer* (lancé sur la console) ou avec FATXplorer.
+- No target connected in the app (disconnect first, as with the BadAvatar tool) —
+  this tool is what will have you pick the console, at step 6: over the network (console
+  turned on, Aurora running) or through the hard drive connected to the computer.
+- If the `HddX` partition doesn't exist at all on your drive, this tool can't create it
+  — it will tell you so. You first need to recreate it with the *HDD Compatibility Partition
+  Fixer* homebrew (run on the console) or with FATXplorer.
 
-## Étapes
+## Steps
 
-1. Déconnectez toute cible dans l'app si besoin.
-2. Allez dans la **Toolbox** → carte **Original Xbox compatibility**.
-3. Cochez **« Backup the current compatibility files first (zip file) »** si c'est votre
-   premier passage.
-4. Choisissez le pack à installer (voir tableau ci-dessous).
-5. Cochez **« Update the per-title configs to support more games »** pour ajouter les fichiers
-   de configuration par jeu les plus à jour (utilisés par le **Xefu Spoofer**, voir Dépannage) —
-   ils permettent de régler au mieux chaque jeu.
-6. Lancez l'installation. Dans la fenêtre **« Which Xbox 360 should get the compatibility
-   files? »**, choisissez **Remote Xbox 360 over Network (WiFi / Ethernet)** ou **Xbox 360
-   Internal Hard Drive (FATX)**, puis **Next** pour confirmer.
+1. Disconnect any target in the app if needed.
+2. Go to the **Toolbox** → **Original Xbox compatibility** card.
+3. Tick **"Backup the current compatibility files first (zip file)"** if this is your
+   first run.
+4. Choose the pack to install (see the table below).
+5. Tick **"Update the per-title configs to support more games"** to add the most up-to-date
+   per-game configuration files (used by **Xefu Spoofer**, see Troubleshooting) — they let you
+   fine-tune each game.
+6. Start the installation. In the **"Which Xbox 360 should get the compatibility
+   files?"** window, choose **Remote Xbox 360 over Network (WiFi / Ethernet)** or **Xbox 360
+   Internal Hard Drive (FATX)**, then **Next** to confirm.
 
-> 📸 **Capture à prendre** : la carte « Original Xbox compatibility » dans la Toolbox, avec le
-> sélecteur de pack visible.
+> 📸 **Screenshot to take**: the "Original Xbox compatibility" card in the Toolbox, with the
+> pack selector visible.
 
-## Quel pack choisir ?
+## Which pack should I choose?
 
-| Pack | Ce que c'est | Console |
+| Pack | What it is | Console |
 |---|---|---|
-| **Retail — non modifié** | Les émulateurs officiels, tels que sur un disque d'origine. | N'importe quelle console, même stock |
-| **Hacké — sans liste blanche** | Les mêmes, sans restriction ni liste de jeux autorisés, plus des émulateurs plus récents. | JTAG / RGH / XDK uniquement |
-| **Hacké — avec HUD** | Comme ci-dessus, mais le guide Xbox 360 reste accessible en jeu (utilise plus de mémoire, quelques jeux tournent moins bien). | JTAG / RGH / XDK uniquement |
+| **Retail — unmodified** | The official emulators, as found on a factory drive. | Any console, even stock |
+| **Hacked — no whitelist** | The same ones, with no restrictions or game whitelist, plus newer emulators. | JTAG / RGH / XDK only |
+| **Hacked — no whitelist, with HUD** | Same as above, but the Xbox 360 guide stays accessible in-game (uses more memory, a few games run worse). | JTAG / RGH / XDK only |
 
-Sur une console modée via ce guide, choisissez un pack **Hacké** pour augmenter la compatibilité avec vos jeux.
+On a console modded with this guide, choose a **Hacked** pack to improve compatibility with
+your games.
 
-Pour les utilisateurs avancés, il est possible d'ajouter ses propres packs (une simple URL) dans
-la page **Settings** de l'app ; ils viennent s'ajouter à la liste, après les packs par défaut.
+Advanced users can add their own packs (a simple URL) in the app's **Settings** page; they
+are added to the list, after the default packs.
 
-## Restaurer une sauvegarde
+## Restoring a backup
 
-L'icône **« Restore a compatibility backup (.zip) »** (en haut à droite de la carte) permet de
-reprendre une archive que l'outil a créée précédemment et de la remettre sur une console, avec
-les mêmes étapes que pour installer un pack.
+The **"Restore a compatibility backup (.zip)"** icon (top right of the card) lets you take an
+archive previously created by the tool and put it back on a console, with the same steps as
+installing a pack.
 
-## Dépannage
+## Troubleshooting
 
-- **Un jeu plante, se fige ou n'avance pas dans les menus** : ce n'est souvent pas une mauvaise
-  copie du jeu, mais le mauvais **émulateur** sélectionné pour ce jeu précis. Utilisez le script
-  **Xefu Spoofer** sur la console (dans Aurora : *Back → Scripts → Aurora Repo Browser →
-  Utility Scripts → Xefu Spoofer*) pour choisir la bonne révision, en consultant la
-  [liste de compatibilité ConsoleMods](https://consolemods.org/wiki/Xbox_360:Original_Xbox_Games_Compatibility_List).
-- **Un jeu se fige avec un écran noir** : désactivez les plugins avant de lancer le jeu
-  (serveurs stealth, HvP2, Aurora Crash Patcher), ou appuyez sur Eject juste après l'allumage
-  pour démarrer plugins désactivés.
-- **Un jeu perd beaucoup d'images/seconde** (GTA III, Vice City, Halo CE, Counter-Strike…) :
-  passez l'affichage de la console en 480p.
-- **Après un changement de pack, un jeu se comporte bizarrement** : essayez de vider le cache
-  système (*Réglages système → Système → Stockage → Vider le cache système*).
+- **A game crashes, freezes or gets stuck in the menus**: this is often not a bad copy of the
+  game, but the wrong **emulator** revision selected for that specific game. Use the
+  **Xefu Spoofer** script on the console (in Aurora: *Back → Scripts → Aurora Repo Browser →
+  Utility Scripts → Xefu Spoofer*) to choose the right revision, checking the
+  [ConsoleMods compatibility list](https://consolemods.org/wiki/Xbox_360:Original_Xbox_Games_Compatibility_List).
+- **A game freezes on a black screen**: disable plugins before launching the game
+  (stealth servers, HvP2, Aurora Crash Patcher), or press Eject right after powering on to boot
+  with plugins disabled.
+- **A game drops a lot of frames** (GTA III, Vice City, Halo CE, Counter-Strike…):
+  set the console's display output to 480p.
+- **After switching packs, a game behaves strangely**: try clearing the system cache
+  (*Settings → System → Storage* → highlight a storage device, press **Y** (Device Options) →
+  **Clear System Cache**).

@@ -1,12 +1,12 @@
-**[🏠 Accueil](Home)**
+**[🏠 Home](Home)**
 
-**Préparer la console**
-- [Créer une clé USB BadAvatar](Create-a-BadAvatar-USB-Key)
+**Prepare the console**
+- [Create a BadAvatar USB key](Create-a-BadAvatar-USB-Key)
 
-**Choisir une méthode**
-- [A · Disque USB externe](Method-A-External-USB-Drive)
-- [B · Disque interne + clé USB](Method-B-Internal-Drive-and-USB-Key)
-- [C · Tout en interne](Method-C-Fully-Internal)
+**Install the mod & games**
+- [A · External USB drive](Method-A-External-USB-Drive)
+- [B · Internal drive + USB key](Method-B-Internal-Drive-and-USB-Key)
+- [C · Fully internal](Method-C-Fully-Internal)
 
-**Aller plus loin**
-- [Compatibilité Xbox originale](OG-Xbox-Compatibility)
+**Going further**
+- [Original Xbox compatibility](OG-Xbox-Compatibility)

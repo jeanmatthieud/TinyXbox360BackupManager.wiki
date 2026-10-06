@@ -1,30 +1,30 @@
-# Method A : Jeux et mod sur disque USB externe (débutant)
+# Method A: Games and mod on an external USB drive (beginner)
 
-La méthode la plus simple : tout — le mod et vos jeux — vit sur un **disque dur externe**
-(une clé USB seule n'a en général pas assez de place pour plusieurs jeux) branché en
-permanence sur la console.
+The simplest method: everything — the mod and your games — lives on an **external hard drive**
+(a USB key alone usually doesn't have enough room for several games) permanently plugged into
+the console.
 
-## Prérequis
+## Requirements
 
-- Un disque dur externe, assez grand pour vos jeux, formaté en FAT32.
+- An external hard drive, large enough for your games, formatted as FAT32.
 
-## Étapes
+## Steps
 
-1. Suivez [Créer une clé USB BadAvatar](Create-a-BadAvatar-USB-Key) en utilisant **votre disque dur externe** comme
-   support (à la place d'une simple clé USB).
-2. Une fois le disque prêt, dans TinyXbox360BackupManager, cliquez sur l'icône **Select a
-   target** (bas à gauche) → **Local Removable USB Drive** → sélectionnez votre disque dans la
-   liste.
-3. Ajoutez vos jeux : voir la section « [Installation des jeux](Home#installation-des-jeux) »
-   de la page d'accueil.
-4. Une fois vos jeux copiés, éjectez proprement le disque, branchez-le sur la Xbox 360.
-5. Démarrez la console en suivant la section « Démarrer la console avec la clé » de
-   [Créer une clé USB BadAvatar](Create-a-BadAvatar-USB-Key) : pensez à couper Internet avant l'allumage.
+1. Follow [Create a BadAvatar USB key](Create-a-BadAvatar-USB-Key) using **your external hard
+   drive** as the device (instead of a plain USB key).
+2. Once the drive is ready, in TinyXbox360BackupManager, click the **Select a target** icon
+   (bottom left) → **Local Removable USB Drive** → select your drive in the list.
+3. Add your games: see the "[Installing games](Home#installing-games)" section of the home
+   page.
+4. Once your games are copied, safely eject the drive and plug it into the Xbox 360.
+5. Start the console by following the "Booting the console with the key" section of
+   [Create a BadAvatar USB key](Create-a-BadAvatar-USB-Key): remember to cut the Internet
+   connection before powering on.
 
-> 📸 **Capture à prendre** : la fenêtre de connexion avec « Local Removable USB Drive »
-> sélectionné.
+> 📸 **Screenshot to take**: the connection window with "Local Removable USB Drive"
+> selected.
 
-## Dépannage
+## Troubleshooting
 
-- **Le disque n'apparaît pas dans la liste** : vérifiez qu'il est bien formaté en FAT32 —
-  les autres formats ne sont pas supportés.
+- **The drive doesn't show up in the list**: make sure it is formatted as FAT32 — other
+  formats are not supported.

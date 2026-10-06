@@ -1,62 +1,61 @@
-# Method C : Jeux et mod sur disque interne (expert)
+# Method C: Games and mod on the internal drive (expert)
 
-Le mod est installé **directement sur le disque dur de la console** : plus besoin de clé USB
-au démarrage. Les jeux sont copiés en branchant ce même disque sur votre ordinateur.
+The mod is installed **directly on the console's hard drive**: no more USB key needed at
+startup. Games are copied by connecting that same drive to your computer.
 
 > [!WARNING]
-> **Expérimental, réservé aux utilisateurs à l'aise avec un adaptateur de disque et l'idée de
-> faire une sauvegarde avant.** Préférez la [Method A](Method-A-External-USB-Drive) ou la
-> [Method B](Method-B-Internal-Drive-and-USB-Key) en cas de doute.
+> **Experimental, only for users comfortable with a drive adapter and with making a backup
+> first.** If in doubt, prefer [Method A](Method-A-External-USB-Drive) or
+> [Method B](Method-B-Internal-Drive-and-USB-Key).
 
-## Prérequis
+## Requirements
 
-- Un adaptateur SATA/eSATA ou SATA/USB pour brancher le disque de la console sur votre
-  ordinateur.
-- Les droits nécessaires pour accéder au disque brut depuis TinyXbox360BackupManager :
-  - **Windows** : lancer l'app en tant qu'administrateur (clic droit → *Exécuter en tant
-    qu'administrateur*).
-  - **macOS** : lancer l'app depuis le Terminal avec `sudo` (voir le
-    [README du projet](https://github.com/jeanmatthieud/TinyXbox360BackupManager#electric_plug-using-the-consoles-hard-drive)).
-  - **Linux** : donner l'accès au disque avec `setfacl` (voir le
-    [README du projet](https://github.com/jeanmatthieud/TinyXbox360BackupManager#electric_plug-using-the-consoles-hard-drive)).
+- A SATA-to-eSATA or SATA-to-USB adapter to connect the console's drive to your
+  computer.
+- The permissions required to access the raw disk from TinyXbox360BackupManager:
+  - **Windows**: run the app as administrator (right-click → *Run as administrator*).
+  - **macOS**: launch the app from the Terminal with `sudo` (see the
+    [project README](https://github.com/jeanmatthieud/TinyXbox360BackupManager#electric_plug-using-the-consoles-hard-drive)).
+  - **Linux**: grant access to the disk with `setfacl` (see the
+    [project README](https://github.com/jeanmatthieud/TinyXbox360BackupManager#electric_plug-using-the-consoles-hard-drive)).
 
 > [!CAUTION]
-> **Ne laissez jamais votre ordinateur formater, initialiser ou « réparer » ce disque.**
-> Windows/macOS ne reconnaissent pas son système de fichiers et proposeront de le faire —
-> acceptez et vous perdez tout. Sur l'invite, cliquez **Annuler** (Windows), **Ignorer**
-> (macOS) ; sur Linux, le disque n'apparaît simplement dans aucun gestionnaire de fichiers,
-> c'est normal. Faites une sauvegarde avant votre première écriture.
+> **Never let your computer format, initialize or "repair" this drive.**
+> Windows/macOS don't recognize its file system and will offer to do so — accept and you lose
+> everything. At the prompt, click **Cancel** (Windows) or **Ignore** (macOS); on Linux, the
+> drive simply doesn't show up in any file manager, which is normal. Make a backup before your
+> first write.
 
-## Étapes
+## Steps
 
-1. Éteignez la console et sortez son disque dur — la procédure dépend du modèle :
+1. Turn off the console and remove its hard drive — the procedure depends on the model:
    - [Xbox 360 E](https://www.ifixit.com/Guide/Xbox+360+E+Hard+Drive+Replacement/22179)
    - [Xbox 360 S (Slim)](https://www.ifixit.com/Guide/Xbox+360+S+Hard+Drive+Replacement/3184)
    - [Xbox 360 (Fat)](https://web.archive.org/web/20250822204040/https://www.chlazza.net/xboxhdd.html)
-2. Branchez le disque à votre ordinateur via l'adaptateur. **Si votre système propose de
-   formater/initialiser le disque, refusez** (voir l'avertissement ci-dessus).
-3. Lancez TinyXbox360BackupManager avec les droits nécessaires (voir Prérequis).
-4. Allez dans la **Toolbox** → sur la carte **BadAvatar on a console hard drive**, cliquez sur
-   **Install BadAvatar on an internal console hard drive** pour l'installer directement sur ce
-   disque.
-5. Cliquez sur l'icône **Select a target** → **Xbox 360 Internal Hard Drive (FATX)** →
-   sélectionnez le disque dans la liste.
-6. Ajoutez vos jeux : voir la section « [Installation des jeux](Home#installation-des-jeux) »
-   de la page d'accueil — la copie est locale, donc rapide.
-7. Une fois terminé, débranchez le disque et remontez-le dans la console.
-8. Rallumez la console **sans aucune clé USB branchée** : le mod se lance de lui-même.
+2. Connect the drive to your computer through the adapter. **If your system offers to
+   format/initialize the drive, decline** (see the warning above).
+3. Launch TinyXbox360BackupManager with the required permissions (see Requirements).
+4. Go to the **Toolbox** → on the **BadAvatar on a console hard drive** card, click
+   **Install BadAvatar on an internal console hard drive** to install it directly on this
+   drive.
+5. Click the **Select a target** icon → **Xbox 360 Internal Hard Drive (FATX)** →
+   select the drive in the list.
+6. Add your games: see the "[Installing games](Home#installing-games)" section of the home
+   page — the copy is local, so it's fast.
+7. When you're done, disconnect the drive and put it back in the console.
+8. Turn the console back on **with no USB key plugged in**: the mod launches by itself.
 
-> 📸 **Capture à prendre** : la carte « BadAvatar on a console hard drive » dans la Toolbox,
-> puis la fenêtre de connexion avec « Xbox 360 Internal Hard Drive (FATX) » sélectionné.
+> 📸 **Screenshot to take**: the "BadAvatar on a console hard drive" card in the Toolbox,
+> then the connection window with "Xbox 360 Internal Hard Drive (FATX)" selected.
 
-## Dépannage
+## Troubleshooting
 
-- **Le disque n'apparaît pas dans l'app** : vérifiez les droits d'accès (voir Prérequis) —
-  sans eux, les disques apparaissent grisés.
-- **Mon disque fait plus de 500 Go et le mod refuse de s'installer** : il s'agit probablement
-  d'un disque **Bad Storage**, non supporté pour installer BadAvatar. Il reste toutefois
-  possible d'y installer vos jeux directement (étape 5 et suivantes) — il vous faudra alors
-  passer par la [Method B](Method-B-Internal-Drive-and-USB-Key) pour lancer le mod via une clé USB.
-- Pour retirer le mod du disque, connectez-vous au disque (« Xbox 360 Internal Hard Drive
-  (FATX) »), puis sur la page **Device status**, carte **BadAvatar on the hard drive**, cliquez
-  sur **Remove BadAvatar from this hard drive**.
+- **The drive doesn't show up in the app**: check the access permissions (see Requirements) —
+  without them, drives appear greyed out.
+- **My drive is larger than 500 GB and the mod refuses to install**: it is probably a
+  **Bad Storage** drive, which is not supported for installing BadAvatar. You can still install
+  your games on it directly (step 5 onwards) — you will then need to use
+  [Method B](Method-B-Internal-Drive-and-USB-Key) to launch the mod from a USB key.
+- To remove the mod from the drive, connect to the drive ("Xbox 360 Internal Hard Drive
+  (FATX)"), then on the **Device status** page, **BadAvatar on the hard drive** card, click
+  **Remove BadAvatar from this hard drive**.

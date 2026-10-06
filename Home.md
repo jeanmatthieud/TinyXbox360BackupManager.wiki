@@ -1,91 +1,89 @@
-# Comment modder une Xbox360 en 2026
+# How to mod an Xbox 360 in 2026
 
-Le but de ce guide est de modder logiciellement une Xbox360 le plus simplement possible, afin de pouvoir jouer rapidement à vos jeux favoris.
-Ce guide ne vous indiquera pas où trouver vos jeux.
+The goal of this guide is to softmod an Xbox 360 as simply as possible, so you can quickly play your favorite games.
+This guide will not tell you where to find your games.
 
-## Avant de commencer
+## Before you start
 
-- Vous avez vos jeux (ISO ou archives) déjà sur votre ordinateur.
-- Vous avez téléchargé [TinyXbox360BackupManager](https://github.com/jeanmatthieud/TinyXbox360BackupManager) sur votre ordinateur.
+- You already have your games (ISOs or archives) on your computer.
+- You have downloaded [TinyXbox360BackupManager](https://github.com/jeanmatthieud/TinyXbox360BackupManager) to your computer.
 
-## Prérequis de compatibilité
+## Compatibility requirements
 
-- **Toute console Xbox 360** (Fat, Slim, E) est compatible, à condition d'avoir la **dernière
-  version du dashboard, la 2.0.17559.0** (vérifiable dans **Settings › System › Console Info**).
-  Si ce n'est pas le cas, pas de panique : la mise à jour peut être installée **en même temps
-  que le mod**, voir [Créer une clé USB BadAvatar](Create-a-BadAvatar-USB-Key).
-- **Déconnectez la console d'Internet** avant de lancer l'exploit (câble Ethernet débranché,
-  réseau Wi-Fi oublié) — sans quoi vous risquez un bannissement Xbox Live.
-- **Désactivez la connexion automatique de profil** : bouton Guide Xbox → onglet **Settings** →
-  **Profile** → **Sign-in Preferences** → désactivez l'**Auto Sign-in**. Cela permet au mod de
-  se déclencher tout seul au démarrage, sans profil déjà connecté qui l'en empêcherait. Détails :
+- **Any Xbox 360 console** (Fat, Slim, E) is compatible, as long as it runs the **latest
+  dashboard version, 2.0.17559.0** (check it in **Settings › System › Console Settings › System Info**).
+  If it doesn't, don't panic: the update can be installed **at the same time as the mod**, see
+  [Create a BadAvatar USB key](Create-a-BadAvatar-USB-Key).
+- **Disconnect the console from the Internet** before running the exploit (Ethernet cable
+  unplugged, Wi-Fi network forgotten) — otherwise you risk an Xbox Live ban.
+- **Disable automatic profile sign-in**: Xbox Guide button → **Settings** tab →
+  **Profile** → **Sign-in Preferences** → turn off **Auto Sign-in**. This lets the mod
+  trigger on its own at startup, without an already signed-in profile getting in the way. Details:
   [ConsoleMods](https://consolemods.org/wiki/Xbox_360:Bad_Update#Disabling_Profile_Auto_Sign-In_(ABadAvatar)).
 
-## Comment fonctionne le mod
+## How the mod works
 
-Si vous n'avez jamais moddé de Xbox 360, voici le principe, identique quelle que soit la méthode
-choisie :
+If you have never modded an Xbox 360 before, here is how it works — the same whichever method
+you choose:
 
-1. Un petit programme (l'« exploit », ici **BadAvatar**) se lance tout seul à l'écran de
-   connexion des profils, au démarrage de la console — pas besoin de jeu ni de manipulation
-   particulière.
-2. Ce programme déclenche en cascade d'autres outils qui contournent les protections logicielles
-   de la console.
-3. Au bout de cette chaîne, un dashboard personnalisé, **Aurora**, se lance à la place du
-   dashboard Microsoft habituel. C'est depuis Aurora que vous retrouverez et lancerez vos jeux.
+1. A small program (the "exploit", here **BadAvatar**) runs on its own at the profile sign-in
+   screen when the console starts — no game or special action required.
+2. This program triggers a chain of other tools that bypass the console's software
+   protections.
+3. At the end of this chain, a custom dashboard, **Aurora**, launches instead of the usual
+   Microsoft dashboard. Aurora is where you will find and launch your games.
 
-Cette opération s'exécute automatiquement à chaque démarrage, en quelques secondes seulement,
-tant que la clé USB ou le disque dur qui la contient reste branché sur la console (méthodes A et
-B ci-dessous). Avec la méthode C, ce n'est pas différent : le mod doit être exécuté à chaque
-démarrage également, sauf qu'il est installé sur le disque dur de la console elle-même, donc
-aucun élément supplémentaire à brancher.
+This runs automatically at every startup, in just a few seconds, as long as the USB key or hard
+drive that holds it stays plugged into the console (methods A and B below). Method C is no
+different: the mod must also run at every startup, except that it is installed on the console's
+own hard drive, so there is nothing extra to plug in.
 
-## Choix et mod de la console
+## Choosing a method and modding the console
 
-Il y a trois choix qui s'offrent à vous, en fonction de votre Xbox 360 et du matériel à votre disposition.
+There are three options available to you, depending on your Xbox 360 and the hardware you have.
 
-| Méthode | Niveau | Mod / Jeux | Avantages | Inconvénients |
+| Method | Level | Mod / Games | Pros | Cons |
 |---|---|---|---|---|
-| [A. Disque USB externe](Method-A-External-USB-Drive) | Débutant | Les deux sur un disque dur externe, branché en permanence sur la console | Jeux copiés rapidement ; rien à démonter | Disque externe branché en permanence ; compatibilité Xbox OG limitée sans le [Toolbox de compatibilité](OG-Xbox-Compatibility) |
-| [B. Disque interne, mod par clé USB](Method-B-Internal-Drive-and-USB-Key) | Intermédiaire | Mod sur une clé USB ; jeux sur le disque interne (copiés en FTP) | Une clé USB suffit, très discret | Copie des jeux lente (FTP) ; console et ordinateur doivent être sur le même réseau local |
-| [C. Tout en interne](Method-C-Fully-Internal) | Expert | Les deux sur le disque dur de la console | Rien de branché au quotidien ; transferts très rapides | Adaptateur SATA/eSATA/USB nécessaire ; disque à ressortir pour ajouter des jeux (ou FTP, lent) ; incompatible Bad Storage (stockage > 500 Go) |
+| [A. External USB drive](Method-A-External-USB-Drive) | Beginner | Both on an external hard drive, permanently plugged into the console | Games copy quickly; nothing to take apart | External drive permanently plugged in; limited original Xbox compatibility without the [compatibility Toolbox](OG-Xbox-Compatibility) |
+| [B. Internal drive, mod via USB key](Method-B-Internal-Drive-and-USB-Key) | Intermediate | Mod on a USB key; games on the internal drive (copied over FTP) | A USB key is enough, very discreet | Slow game transfers (FTP); console and computer must be on the same local network |
+| [C. Fully internal](Method-C-Fully-Internal) | Expert | Both on the console's hard drive | Nothing plugged in day to day; very fast transfers | Requires a SATA-to-eSATA/USB adapter; drive must be pulled out to add games (or FTP, slow); not compatible with Bad Storage (storage > 500 GB) |
 
-Quelle que soit la méthode choisie, il reste toujours possible par la suite d'envoyer des jeux
-par FTP (voir la [Method B](Method-B-Internal-Drive-and-USB-Key)), tant qu'Aurora tourne sur la
+Whichever method you choose, you can always send games over FTP later on (see
+[Method B](Method-B-Internal-Drive-and-USB-Key)), as long as Aurora is running on the
 console.
 
-## Installation des jeux
+## Installing games
 
-Une fois votre cible connectée dans TinyXbox360BackupManager (l'étape de connexion dépend de la
-méthode choisie), l'ajout de jeux se fait toujours de la même façon :
+Once your target is connected in TinyXbox360BackupManager (the connection step depends on the
+method you chose), adding games always works the same way:
 
-1. À la première connexion, une fenêtre **Target content storage** s'ouvre et propose les
-   dossiers par défaut où stocker vos jeux. Cliquez sur **Confirm** — l'app ne redemandera plus.
-2. Ajoutez vos jeux avec le bouton **+** (« Add new games (ISO / XBLA) ») ou par
-   glisser-déposer. L'app détecte le type de fichier, le convertit et le copie au bon endroit.
-3. Les jeux apparaissent dans la grille. Un clic sur un jeu permet de voir les éléments
-   installés pour lui (disques, DLC…).
+1. On the first connection, a **Target content storage** window opens and suggests the default
+   folders to store your games in. Click **Confirm** — the app won't ask again.
+2. Add your games with the **+** button ("Add new games (ISO / XBLA)") or by drag and drop.
+   The app detects the file type, converts it and copies it to the right place.
+3. The games appear in the grid. Clicking a game shows the items installed for it (discs,
+   DLC…).
 
-> 📸 **Capture à prendre** : la fenêtre « Target content storage » avec Confirm, puis la grille
-> de jeux avec quelques jaquettes.
+> 📸 **Screenshot to take**: the "Target content storage" window with Confirm, then the game
+> grid with a few covers.
 
-## Configuration d'Aurora
+## Configuring Aurora
 
-Une fois sur Aurora, quelques réglages sont à faire une bonne fois pour toutes (bouton **Start**
-pour ouvrir **Settings**) :
+Once in Aurora, a few settings need to be set once and for all (press **Start** to open
+**Settings**):
 
-- **Content → Manage Paths** : ajoutez les dossiers où l'app installe vos jeux (le chemin exact
-  est indiqué par la Toolbox si un dossier manque) avec une profondeur de scan de 3 ou plus —
-  c'est ce qui fait apparaître vos jeux dans la bibliothèque Aurora.
-- **Assets** : télécharge les synopsis, notes et jaquettes depuis le Xbox Live Marketplace pour
-  tous vos jeux — nécessite que la console ait accès à Internet. Vous pouvez reconnecter la
-  console au réseau une fois sur Aurora : XeUnshackle bloque automatiquement l'accès à Xbox Live
-  (« Live Block »), pas de risque de bannissement.
-- **Profile** : permet de définir un profil en connexion automatique dans Aurora, pour ne plus
-  avoir à le sélectionner à chaque démarrage.
+- **Content → Manage Paths**: add the folders where the app installs your games (the Toolbox
+  shows the exact path if a folder is missing) with a scan depth of 3 or more — this is what
+  makes your games show up in the Aurora library.
+- **Assets**: downloads descriptions, ratings and box art from the Xbox Live Marketplace for
+  all your games — requires the console to have Internet access. You can reconnect the console
+  to the network once Aurora is running: XeUnshackle automatically blocks access to Xbox Live
+  ("Live Block"), so there is no risk of a ban.
+- **Profile**: lets you set a profile to sign in automatically in Aurora, so you no longer have
+  to select it at every startup.
 
-> 📸 **Capture à prendre** : les écrans Settings → Content → Manage Paths, Assets et Profile
-> d'Aurora.
+> 📸 **Screenshot to take**: Aurora's Settings → Content → Manage Paths, Assets and Profile
+> screens.
 
-## Pour aller plus loin
-- [Augmenter la compatibilité des jeux Xbox (originale) sur votre 360](OG-Xbox-Compatibility)
+## Going further
+- [Improve original Xbox game compatibility on your 360](OG-Xbox-Compatibility)
