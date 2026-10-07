@@ -14,15 +14,15 @@ the console.
    drive** as the device (instead of a plain USB key).
 2. Once the drive is ready, in TinyXbox360BackupManager, click the **Select a target** icon
    (bottom left) → **Local Removable USB Drive** → select your drive in the list.
+
+![Connect to an USB storage](images/target-select-usb.png)
+
 3. Add your games: see the "[Installing games](Home#installing-games)" section of the home
    page.
 4. Once your games are copied, safely eject the drive and plug it into the Xbox 360.
 5. Start the console by following the "Booting the console with the key" section of
    [Create a BadAvatar USB key](Create-a-BadAvatar-USB-Key): remember to cut the Internet
    connection before powering on.
-
-> 📸 **Screenshot to take**: the connection window with "Local Removable USB Drive"
-> selected.
 
 ## Troubleshooting
 

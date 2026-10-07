@@ -40,13 +40,14 @@ own hard drive, so there is nothing extra to plug in.
 
 ## Choosing a method and modding the console
 
-There are three options available to you, depending on your Xbox 360 and the hardware you have.
+There are four options available to you, depending on your Xbox 360 and the hardware you have.
 
 | Method | Level | Mod / Games | Pros | Cons |
 |---|---|---|---|---|
 | [A. External USB drive](Method-A-External-USB-Drive) | Beginner | Both on an external hard drive, permanently plugged into the console | Games copy quickly; nothing to take apart | External drive permanently plugged in; limited original Xbox compatibility without the [compatibility Toolbox](OG-Xbox-Compatibility) |
 | [B. Internal drive, mod via USB key](Method-B-Internal-Drive-and-USB-Key) | Intermediate | Mod on a USB key; games on the internal drive (copied over FTP) | A USB key is enough, very discreet | Slow game transfers (FTP); console and computer must be on the same local network |
 | [C. Fully internal](Method-C-Fully-Internal) | Expert | Both on the console's hard drive | Nothing plugged in day to day; very fast transfers | Requires a SATA-to-eSATA/USB adapter; drive must be pulled out to add games (or FTP, slow); not compatible with Bad Storage (storage > 500 GB) |
+| [D. Peer Pressure (persistent softmod)](https://github.com/grimdoomer/Xbox360PeerPressure/wiki/Installation) | New - Experimental | Mod installed in the console's NAND and on its internal hard drive; games on the internal drive (copied over FTP) | Persistent: nothing to plug in, no exploit to re-trigger at each startup; Up to 2Tb drives | Not compatible with Corona and Winchester consoles; requires a mechanical internal HDD; modifies the NAND (risk of an unbootable console — back up NAND and CPU key first); Dashlaunch not supported |
 
 Whichever method you choose, you can always send games over FTP later on (see
 [Method B](Method-B-Internal-Drive-and-USB-Key)), as long as Aurora is running on the
@@ -59,13 +60,18 @@ method you chose), adding games always works the same way:
 
 1. On the first connection, a **Target content storage** window opens and suggests the default
    folders to store your games in. Click **Confirm** — the app won't ask again.
+
+![Target content storage window](images/target-content-storage.png)
+
 2. Add your games with the **+** button ("Add new games (ISO / XBLA)") or by drag and drop.
    The app detects the file type, converts it and copies it to the right place.
+
+![Conversion queue](images/conversion-queue.png)
+
 3. The games appear in the grid. Clicking a game shows the items installed for it (discs,
    DLC…).
 
-> 📸 **Screenshot to take**: the "Target content storage" window with Confirm, then the game
-> grid with a few covers.
+![Game list](images/game-list.png)
 
 ## Configuring Aurora
 

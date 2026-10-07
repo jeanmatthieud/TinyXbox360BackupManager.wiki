@@ -17,15 +17,18 @@ need to open the console.
 3. On the **BadAvatar USB key** card, if your dashboard is not version 2.0.17559.0, tick
    **"Download and add the official system update"**: it will be installed automatically on
    first boot, along with BadAvatar.
+
+![BadAvatar card](images/badavatar-card.png)
+
 4. Click **Create the BadAvatar USB key**.
 5. In the **Select the USB key for BadAvatar** window, pick your key/drive from the list —
    double-check the size and name so you don't pick the wrong device.
+
+![Game list](images/badavatar-select-usb-key.png)
+
 6. Confirm: the app downloads the required components (ABadAvatar, XeUnshackle, Aurora) and
    installs them on the device.
 7. When it's done, safely eject the drive.
-
-> 📸 **Screenshot to take**: the Toolbox with the "BadAvatar USB key" card, then the
-> "Select the USB key for BadAvatar" window.
 
 ## Booting the console with the key
 

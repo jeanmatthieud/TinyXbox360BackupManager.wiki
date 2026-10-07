@@ -23,10 +23,18 @@ the console's **internal hard drive** over the network (FTP).
 4. In TinyXbox360BackupManager, click the **Select a target** icon (bottom left) →
    **Remote Xbox 360 over Network (WiFi / Ethernet)**. The app automatically searches for your
    Xbox 360 on the network and shows its IP address if it finds it.
+
+![Connect over network (FTP)](images/target-select-ftp.png)
+
 5. If it isn't found, click **Enter manually** and fill in the IP address and the FTP
    credentials (`xboxftp` / `xboxftp` by default) — on the console, in Aurora, press
    **Back** to display its IP address, then **Start → Modules → FTP Server** for the
    credentials. Click **Connect**.
+
+![FTP console found](images/ftp-console-found.png)
+
+![FTP console not found](images/ftp-console-manual.png)
+
 6. Add your games: see the "[Installing games](Home#installing-games)" section of the home
    page. Each game is converted on your computer, then sent to the console over FTP — this is
    the longest step, be patient.
@@ -34,8 +42,7 @@ the console's **internal hard drive** over the network (FTP).
    "[Configuring Aurora](Home#configuring-aurora)", especially **Content → Manage Paths** so
    your games show up.
 
-> 📸 **Screenshot to take**: Aurora's network screen with the IP address visible, then the
-> filled-in FTP connection window in the app, then a game transfer in progress.
+> 📸 **Screenshot to take**: Aurora's network screen with the IP address visible
 
 ## Troubleshooting
 
