@@ -10,7 +10,7 @@ the console.
 
 ## Steps
 
-1. Follow [Create a BadAvatar USB key](Create-a-BadAvatar-USB-Key) using **your external hard
+1. Follow [Create an ABadAvatar USB key](Create-an-ABadAvatar-USB-Key) using **your external hard
    drive** as the device (instead of a plain USB key).
 2. Once the drive is ready, in TinyXbox360BackupManager, click the **Select a target** icon
    (bottom left) → **Local Removable USB Drive** → select your drive in the list.
@@ -21,7 +21,7 @@ the console.
    page.
 4. Once your games are copied, safely eject the drive and plug it into the Xbox 360.
 5. Start the console by following the "Booting the console with the key" section of
-   [Create a BadAvatar USB key](Create-a-BadAvatar-USB-Key): remember to cut the Internet
+   [Create an ABadAvatar USB key](Create-an-ABadAvatar-USB-Key): remember to cut the Internet
    connection before powering on.
 
 ## Troubleshooting

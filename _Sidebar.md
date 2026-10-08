@@ -1,7 +1,7 @@
 **[🏠 Home](Home)**
 
 **Prepare the console**
-- [Create a BadAvatar USB key](Create-a-BadAvatar-USB-Key)
+- [Create an ABadAvatar USB key](Create-an-ABadAvatar-USB-Key)
 
 **Install the mod & games**
 - [A · External USB drive](Method-A-External-USB-Drive)

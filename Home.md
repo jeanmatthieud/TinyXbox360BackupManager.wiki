@@ -13,7 +13,7 @@ This guide will not tell you where to find your games.
 - **Any Xbox 360 console** (Fat, Slim, E) is compatible, as long as it runs the **latest
   dashboard version, 2.0.17559.0** (check it in **Settings › System › Console Settings › System Info**).
   If it doesn't, don't panic: the update can be installed **at the same time as the mod**, see
-  [Create a BadAvatar USB key](Create-a-BadAvatar-USB-Key).
+  [Create an ABadAvatar USB key](Create-an-ABadAvatar-USB-Key).
 - **Disconnect the console from the Internet** before running the exploit (Ethernet cable
   unplugged, Wi-Fi network forgotten) — otherwise you risk an Xbox Live ban.
 - **Disable automatic profile sign-in**: Xbox Guide button → **Settings** tab →
@@ -26,7 +26,7 @@ This guide will not tell you where to find your games.
 If you have never modded an Xbox 360 before, here is how it works — the same whichever method
 you choose:
 
-1. A small program (the "exploit", here **BadAvatar**) runs on its own at the profile sign-in
+1. A small program (the "exploit", here **ABadAvatar**) runs on its own at the profile sign-in
    screen when the console starts — no game or special action required.
 2. This program triggers a chain of other tools that bypass the console's software
    protections.

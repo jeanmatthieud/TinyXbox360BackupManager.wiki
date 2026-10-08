@@ -15,7 +15,7 @@ The **Toolbox** in TinyXbox360BackupManager lets you recreate/update this partit
 
 ## Requirements
 
-- No target connected in the app (disconnect first, as with the BadAvatar tool) —
+- No target connected in the app (disconnect first, as with the ABadAvatar tool) —
   this tool is what will have you pick the console, at step 6: over the network (console
   turned on, Aurora running) or through the hard drive connected to the computer.
 - If the `HddX` partition doesn't exist at all on your drive, this tool can't create it

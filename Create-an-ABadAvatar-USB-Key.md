@@ -1,4 +1,4 @@
-# Create a BadAvatar USB key
+# Create an ABadAvatar USB key
 
 This page is shared by methods [A](Method-A-External-USB-Drive) and
 [B](Method-B-Internal-Drive-and-USB-Key): it explains how to prepare the media that
@@ -14,17 +14,17 @@ need to open the console.
 
 1. Plug the USB key/drive into your computer.
 2. Open TinyXbox360BackupManager and go to the **Toolbox**.
-3. On the **BadAvatar USB key** card, if your dashboard is not version 2.0.17559.0, tick
+3. On the **ABadAvatar USB key** card, if your dashboard is not version 2.0.17559.0, tick
    **"Download and add the official system update"**: it will be installed automatically on
-   first boot, along with BadAvatar.
+   first boot, along with ABadAvatar.
 
-![BadAvatar card](images/badavatar-card.png)
+![ABadAvatar card](images/abadavatar-card.png)
 
-4. Click **Create the BadAvatar USB key**.
-5. In the **Select the USB key for BadAvatar** window, pick your key/drive from the list —
+4. Click **Create the ABadAvatar USB key**.
+5. In the **Select the USB key for ABadAvatar** window, pick your key/drive from the list —
    double-check the size and name so you don't pick the wrong device.
 
-![Game list](images/badavatar-select-usb-key.png)
+![Game list](images/abadavatar-select-usb-key.png)
 
 6. Confirm: the app downloads the required components (ABadAvatar, XeUnshackle, Aurora) and
    installs them on the device.
@@ -34,7 +34,7 @@ need to open the console.
 
 1. Plug the key/drive into the Xbox 360 while the console is off.
 2. **Before turning the console on: disconnect it from the Internet, disable automatic profile
-   sign-in, and unplug any other BadAvatar USB key** (the console looks for a plugged-in key
+   sign-in, and unplug any other ABadAvatar USB key** (the console looks for a plugged-in key
    first) — this is required to avoid getting your account/console banned.
 3. Turn the console on and let it reach the profile/avatar selection screen: the mod triggers
    automatically on this screen, with no further action.

@@ -14,12 +14,12 @@ the console's **internal hard drive** over the network (FTP).
 
 ## Steps
 
-1. Follow [Create a BadAvatar USB key](Create-a-BadAvatar-USB-Key) to prepare your USB key.
+1. Follow [Create an ABadAvatar USB key](Create-an-ABadAvatar-USB-Key) to prepare your USB key.
 2. Connect the console over Ethernet to your local network (router), **without
    Internet/Xbox Live access** — for example by connecting it directly to your computer, or to
    a network/router whose Internet access is cut off.
 3. Start the console with the key plugged in (see "Booting the console with the key" in
-   [Create a BadAvatar USB key](Create-a-BadAvatar-USB-Key)).
+   [Create an ABadAvatar USB key](Create-an-ABadAvatar-USB-Key)).
 4. In TinyXbox360BackupManager, click the **Select a target** icon (bottom left) →
    **Remote Xbox 360 over Network (WiFi / Ethernet)**. The app automatically searches for your
    Xbox 360 on the network and shows its IP address if it finds it.
